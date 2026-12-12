@@ -1,0 +1,29 @@
+{
+  "name": "sf-release-self-healing",
+  "version": "1.0.0",
+  "description": "Autonomous Salesforce Metadata Error Interception, Semantic Root-Cause Diagnosis & Self-Healing Release Engine (TypeScript / Node.js)",
+  "main": "dist/index.js",
+  "bin": {
+    "sf-heal": "./bin/sf-heal.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node bin/sf-heal.js",
+    "demo": "node bin/sf-heal.js --scenario foodhub-validation --target-org demo@example-dev-org.salesforce.com"
+  },
+  "keywords": [
+    "salesforce",
+    "salesforce-devops",
+    "self-healing",
+    "ci-cd",
+    "metadata",
+    "typescript",
+    "sfdx"
+  ],
+  "author": "Humberto Maciel <https://humbertomaciel.click>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^5.9.3"
+  }
+}

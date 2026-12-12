@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+.sfdx/
+.sf/
+.snapshots/
+*.log
+.DS_Store

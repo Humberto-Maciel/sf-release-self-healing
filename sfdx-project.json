@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "demo-scenarios/foodhub-order",
+      "default": true
+    }
+  ],
+  "name": "sf-release-self-healing",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "60.0"
+}
